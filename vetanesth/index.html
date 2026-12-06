@@ -5,7 +5,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="VetAnesth SIM">
 <meta name="theme-color" content="#071016">
 <link rel="icon" type="image/png" href="./apple-touch-icon.png?v=3"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=3"><link rel="manifest" href="./manifest.webmanifest">
@@ -710,7 +710,11 @@ body.student .student-fixed-monitor.iv-intervention-active #ivTopRight{grid-colu
 body.student .student-fixed-monitor.iv-intervention-active{grid-template-rows:repeat(4,78px) auto!important;row-gap:7px!important;align-items:start!important}
 body.student .student-fixed-monitor.iv-intervention-active .hemo{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:3px!important}
 body.student .student-fixed-monitor.iv-intervention-active .hemo>.metric{min-width:0!important}
-</style><style>body:not(.student)[data-instructor-tab="anesthesia"] #mainAnesthesiaBelowPram #stim101Panel{display:block!important;order:4!important;flex:0 0 auto!important}</style></head>
+</style><style>body:not(.student)[data-instructor-tab="anesthesia"] #mainAnesthesiaBelowPram #stim101Panel{display:block!important;order:4!important;flex:0 0 auto!important}</style><style id="vetanesth-ipad-safe-area">
+@media (display-mode: standalone) {
+ body > header { padding-top:calc(12px + env(safe-area-inset-top, 0px)) !important; }
+}
+</style></head>
 <body>
 
 <header>
