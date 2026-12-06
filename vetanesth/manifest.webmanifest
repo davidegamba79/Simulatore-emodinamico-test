@@ -9,15 +9,9 @@
   "theme_color": "#17566e",
   "icons": [
     {
-      "src": "./icon.jpg?v=2",
-      "sizes": "128x128",
-      "type": "image/jpeg",
-      "purpose": "any"
-    },
-    {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
+      "src": "./apple-touch-icon.png?v=3",
+      "sizes": "180x180",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
